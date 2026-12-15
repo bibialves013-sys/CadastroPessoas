@@ -53,10 +53,22 @@ namespace CadastroPessoas
         {
             idade= novaIdade;
         }
-        public void Apresentar()
+
+        public virtual void Apresentar()
         {
             Console.WriteLine("Nome: " + GetNome());
             Console.WriteLine("Idade: " + Idade);
+        }
+        public virtual void Apresentar(bool mostrarTipo)
+        {
+            Apresentar();
+
+            if (mostrarTipo)
+
+            {
+                Console.WriteLine("Tipo: Pessoa");
+            }
+            
         }
 
     }

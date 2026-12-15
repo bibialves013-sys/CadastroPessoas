@@ -14,8 +14,9 @@ namespace CadastroPessoas
                 "Ana Souza ",
                 28,
                 "CLI-001");
-                cliente.CodigoCliente = "CLI-001";
-            Console.WriteLine(cliente);
+
+            cliente.Apresentar();
+            cliente.Apresentar(true);
 
             Funcionario funcionario = new Funcionario(
                 "Carlos Lima",
