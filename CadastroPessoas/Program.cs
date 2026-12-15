@@ -12,7 +12,8 @@ namespace CadastroPessoas
         {
             Cliente cliente = new Cliente(
                 "Ana Souza ",
-                28,;
+                28,
+                "CLI-001");
                 cliente.CodigoCliente = "CLI-001";
             Console.WriteLine(cliente);
 
