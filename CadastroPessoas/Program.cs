@@ -10,6 +10,11 @@ namespace CadastroPessoas
     {
         static void Main(string[] args)
         {
+            Cliente clienteSemCodigo = new Cliente(
+                "Bruno Lima", 
+                31);
+
+
             Cliente cliente = new Cliente(
                 "Ana Souza ",
                 28,

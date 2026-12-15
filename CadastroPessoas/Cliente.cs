@@ -15,10 +15,10 @@ namespace CadastroPessoas
             Apresentar();
         }
 
-        public Cliente(string nome, int idade, string codigoCliente)
+        public Cliente(string nome, int idade)
             : base(nome, idade)
         {
-            CodigoCliente = codigoCliente;
+            CodigoCliente = "SEM-CODIGO";
         }
 
         public override void Apresentar()
