@@ -26,5 +26,12 @@ namespace CadastroPessoas
         { 
             Salario = salario;
         }
+
+        public override void Apresentar()
+        {
+            Console.WriteLine("Funcionario: " + GetNome());
+            Console.WriteLine("Idade: " + Idade);
+            Console.WriteLine("Salário: " + Salario);
+        }
     }
 }

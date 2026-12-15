@@ -29,6 +29,14 @@ namespace CadastroPessoas
                 7000.00m,
                 "Tecnologia");
 
+            Pessoa pessoaCliente = cliente;
+            Pessoa pessoaFuncionario = funcionario;
+            Pessoa pessoaGerente = gerente;
+
+            pessoaCliente.Apresentar();
+            pessoaFuncionario.Apresentar();
+            pessoaGerente.Apresentar();
+
             Console.WriteLine("=== CLIENTE ===");
             cliente.ExibirDadosCliente();
 
