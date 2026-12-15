@@ -8,19 +8,39 @@ namespace CadastroPessoas
 {
     public abstract class Pessoa
     {
-        public string nome;
-        public int idade;
-
-        public void Apresentar()
-        {
-            Console.WriteLine("nome: " + nome);
-            Console.WriteLine("idade: " + idade);
-        }
+        private string nome;
+        private int idade;
 
         public Pessoa(string nome, int idade)
         {
-            nome = nome;
-            idade = idade;
+            SetNome(nome); 
+            SetIdade(idade);
         }
+
+        public string GetNome() 
+        { 
+            return nome;
+        }
+
+        public void  SetNome(string novoNome)
+        {
+            nome= novoNome;
+        }
+
+        public int GetIdade() 
+        { 
+            return idade;
+        }
+
+        public void SetIdade(int novaIdade)
+        {
+            idade= novaIdade;
+        }
+        public void Apresentar()
+        {
+            Console.WriteLine("Nome: " + GetNome());
+            Console.WriteLine("Idade: " + GetIdade());
+        }
+
     }
 }
